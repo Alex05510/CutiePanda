@@ -1,0 +1,37 @@
+.bar-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 0;
+  padding: 1rem;
+}
+
+.stat-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bar-bg {
+  flex: 1;
+  height: 28px;
+  background: #eeeade;
+  border-radius: 10px;
+  border: 1px solid #758478;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+  transition: width 0.4s;
+}
