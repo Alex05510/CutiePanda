@@ -17,6 +17,16 @@ function StatBar({ value, max, icon, color }) {
           }}
         ></div>
       </div>
+      <span
+        className="stat-value"
+        style={{
+          color: value > 10 ? "black" : "red",
+          position: "absolute",
+          left: "50%",
+        }}
+      >
+        {value}%
+      </span>
     </div>
   );
 }
